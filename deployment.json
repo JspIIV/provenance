@@ -1,0 +1,9 @@
+{
+  "name": "Provenance",
+  "contract": "provenance.py",
+  "class": "Provenance",
+  "address": "0x39767efD4cb10CF6f46b4B5CF8cC4F5b47Aea49e",
+  "network": "GenLayer Studionet",
+  "rpc": "https://studio.genlayer.com/api",
+  "verified": "Two submissions. One citing a deed number, a registry, a dated valuation report number, an insurance policy and a permit file: SUPPORTED, no gaps. One that is fluent and confident and cites nothing: ASSERTED, with ownership, value, clear title and no encumbrances named as resting on the submitter's word."
+}
